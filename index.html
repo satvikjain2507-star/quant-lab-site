@@ -563,7 +563,7 @@ function aiPanel(m, sym){
       `<span class="ai-f">${s.n}${it.asof ? s.d(esc(fmtDate(it.asof, false))) : ""}</span></div>`; };
   const title = l => `<span lang="${l}">${AI_TEXT[l].t}</span>`;
   return `<div class="ai lg"><div class="ai-h"><div class="ai-t">${title("en")}${title("hi")}</div>` +
-    `<div class="ai-lang" role="group" aria-label="Language"><button type="button" data-setlang="en">English</button><button type="button" data-setlang="hi" lang="hi">हिन्दी</button></div></div>` +
+    `<div class="ai-lang" role="group" aria-label="Language"><button type="button" data-setlang="en">English</button><button type="button" data-setlang="hi">हिन्दी</button></div></div>` +
     part("en") + part("hi") + `</div>`;
 }
 function meter(h){ return h.why.length ? `<span class="meter" title="${esc(h.why.map(c => c.l + ": " + c.v).join(" | "))}">${h.why.map(c => `<i class="${c.good ? "hi" : ""}" style="height:${Math.max(10, c.p)}%"></i>`).join("")}</span>` : `<span class="mut">n/a</span>`; }
